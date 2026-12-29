@@ -1,0 +1,33 @@
+{
+ "n": 6092,
+ "name": "Walking & Cycling Mobility Organizer",
+ "function": "Walking route planner for the neighborhood",
+ "palette": "#22d3ee",
+ "layout": "path",
+ "port": 60920,
+ "defaults": [
+  28.0,
+  9.0,
+  2.0,
+  8.0
+ ],
+ "result": [
+  19.0,
+  2.38,
+  25.0,
+  32.14
+ ],
+ "inputs": [
+  "Walking routes to plan",
+  "Routes already planned",
+  "Routes planned per week",
+  "Weeks of planning"
+ ],
+ "outputs": [
+  "Still to plan",
+  "Needed per week",
+  "Projected planned",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M24 100 C24 60 60 84 60 52 C60 28 92 36 96 18\" fill=\"none\" stroke=\"#22d3ee\" stroke-width=\"5\" stroke-dasharray=\"2 10\" stroke-linecap=\"round\"/><circle cx=\"24\" cy=\"100\" r=\"8\" fill=\"#22d3ee\"/><path d=\"M96 6 c-9 0-15 6-15 14 0 10 15 22 15 22 s15-12 15-22 c0-8-6-14-15-14z\" fill=\"none\" stroke=\"#22d3ee\" stroke-width=\"5\"/><circle cx=\"96\" cy=\"20\" r=\"5\" fill=\"#22d3ee\"/></svg>"
+}
