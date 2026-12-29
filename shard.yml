@@ -1,0 +1,10 @@
+name: ara6092
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Walking & Cycling Mobility Organizer — Walking route planner for the neighborhood (ARA 6092, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara6092:
+    main: src/main.cr
